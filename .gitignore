@@ -1,0 +1,11 @@
+/.DS_Store
+/.vscode/
+/__pycache__/
+/synth
+/merge_logs
+/music*.wav
+/merged*.txt
+!/merged_example.txt
+!/merged_expected.txt
+/reads*.tsv
+!/reads_example.tsv
